@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Kanishka M | **Reg. No.:** | 26006227 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 05-12-2026 | **Batch / Section:** | 26ODJ102 |
 
 ---
 
@@ -57,13 +57,15 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+<img width="442" height="800" alt="Screenshot 2026-12-05 213714" src="https://github.com/user-attachments/assets/0702887f-636b-4d05-9aa2-7055018ba254" />
+<img width="1045" height="715" alt="Screenshot 2026-12-05 213733" src="https://github.com/user-attachments/assets/9c0e0f26-3904-4ffa-8d21-d7a24c17182d" />
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
+<img width="448" height="803" alt="Screenshot 2026-12-05 213755" src="https://github.com/user-attachments/assets/824c7714-47de-4d29-b466-69598d0d480f" />
+<img width="1047" height="717" alt="Screenshot 2026-12-05 213810" src="https://github.com/user-attachments/assets/506b0486-8d05-4dc4-b022-b1cdfb69a1d1" />
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
@@ -75,31 +77,31 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 | 0.5 | 0.22 |
+| 2 | 1.0 | 0.44 |
+| 3 | 1.5 | 0.66 |
+| 4 | 2.0 | 0.88 |
+| 5 | 2.5 | 1.10 |
+| 6 | 3.0 | 1.32 |
+| 7 | 3.5 | 1.32 |
+| 8 | 4.0 | 1.76 |
+| 9 | 4.5 | 1.98 |
+| 10 | 5.0 | 2.20 |
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 | -0.5 | -0.22 |
+| 2 | -1.0 | -0.44 |
+| 3 | -1.5 | -0.66 |
+| 4 | -2.0 | -0.88 |
+| 5 | -2.5 | -1.10 |
+| 6 | -3.0 | -1.32 |
+| 7 | -3.5 | -1.54 |
+| 8 | -4.0 | -1.98 |
+| 9 | -4.5 | -1.98 |
+| 10 | -5.0 | -2.20 |
 
 ## FORMULA
 
